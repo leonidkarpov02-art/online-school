@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ВАШ-ЛОГИН.github.io/online-school/sitemap.xml
+Sitemap: https://Vsensfive.github.io/online-school/sitemap.xml
